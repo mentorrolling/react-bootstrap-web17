@@ -1,18 +1,15 @@
-# React + Vite
+# Ejercicios con React y Bootstrap
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Este proyecto contiene una serie de ejercicios prácticos desarrollados con **React** y **Bootstrap**. Está orientado a estudiantes que buscan practicar y afianzar sus conocimientos en el desarrollo de interfaces web modernas utilizando estas tecnologías.
 
-Currently, two official plugins are available:
+## Descripción
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+El repositorio incluye ejemplos y actividades que combinan componentes de React con estilos y utilidades de Bootstrap, facilitando el aprendizaje de ambas herramientas en conjunto.
 
-## React Compiler
+## Objetivo
 
-The React Compiler is enabled on this template. See [this documentation](https://react.dev/learn/react-compiler) for more information.
+Brindar a los estudiantes recursos y ejercicios para mejorar sus habilidades en el desarrollo frontend, enfocándose en la integración de React y Bootstrap.
 
-Note: This will impact Vite dev & build performances.
+---
 
-## Expanding the ESLint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+RollingCode School - Web17
